@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authority Dashboard</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(to right, #f8f9fa, #eef2f7);
+      min-height: 100vh;
+    }
+    .profile-card {
+      border-radius: 1rem;
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .dashboard-card {
+      border-radius: 1rem;
+      transition: all 0.3s ease;
+    }
+    .dashboard-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    }
+    .dashboard-icon {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+  <div class="container py-5">
+
+    <!-- Profile Header -->
+    <div class="d-flex justify-content-between align-items-center p-4 profile-card mb-5">
+      <div class="d-flex align-items-center">
+        <i class="bi bi-person-circle text-primary display-4 me-3"></i>
+        <div>
+          <h4 class="mb-0 fw-bold" th:text="${user != null ? user.name : 'Guest'}">John Doe</h4>
+          <span class="text-muted" th:text="${user != null ? user.userType : 'Authority Officer'}">Authority Officer</span>
+        </div>
+      </div>
+      <a href="/logout" class="btn btn-outline-danger">
+        <i class="bi bi-box-arrow-right"></i> Logout
+      </a>
+    </div>
+
+    <!-- Dashboard Actions -->
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card dashboard-card text-center p-4 h-100">
+          <i class="bi bi-calendar-plus text-success dashboard-icon"></i>
+          <h6 class="fw-semibold">Schedule New Exam</h6>
+          <p class="text-muted small">Create and schedule upcoming exams.</p>
+          <a href="/exam/schedule" class="btn btn-success btn-sm mt-2">Go</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card dashboard-card text-center p-4 h-100">
+          <i class="bi bi-calendar-event text-primary dashboard-icon"></i>
+          <h6 class="fw-semibold">View Scheduled Exams</h6>
+          <p class="text-muted small">Check and manage scheduled exams.</p>
+          <a href="/exam/scheduled" class="btn btn-primary btn-sm mt-2">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card dashboard-card text-center p-4 h-100">
+          <i class="bi bi-clock-history text-warning dashboard-icon"></i>
+          <h6 class="fw-semibold">Exam History</h6>
+          <p class="text-muted small">View records of completed exams.</p>
+          <a href="/exam/history" class="btn btn-warning btn-sm mt-2">Check</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

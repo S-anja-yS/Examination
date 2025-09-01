@@ -1,0 +1,199 @@
+body {
+	margin: 0;
+	font-family: 'Segoe UI', sans-serif;
+	background: #f0f4f1;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.main-wrapper {
+	display: flex;
+	flex: 1;
+}
+
+.left-section {
+	flex: 1;
+	background: #e8f5e9;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding: 40px;
+	color: #2e7d32;
+}
+
+.left-section h1 {
+	font-size: 36px;
+	margin-bottom: 10px;
+}
+
+.left-section p {
+	font-size: 18px;
+	max-width: 80%;
+	text-align: center;
+}
+
+.right-section {
+	flex: 1;
+	background: #ffffff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 40px;
+}
+
+.login-box {
+	background-color: #fff;
+	padding: 30px;
+	border-radius: 15px;
+	width: 100%;
+	max-width: 400px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.tabs {
+	display: flex;
+	margin-bottom: 20px;
+	border-bottom: 2px solid #c6e8cd;
+}
+
+.tab {
+	flex: 1;
+	text-align: center;
+	padding: 12px;
+	cursor: pointer;
+	font-weight: bold;
+	color: #4b7156;
+	border-bottom: 3px solid transparent;
+	transition: all 0.3s;
+}
+
+.tab.active {
+	color: #2e7d32;
+	border-color: #66bb6a;
+	background-color: #f1fdf5;
+	border-radius: 5px 5px 0 0;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+}
+
+.user-label {
+	text-align: center;
+	font-size: 18px;
+	font-weight: 600;
+	color: #2e7d32;
+	margin-bottom: 15px;
+}
+
+label {
+	margin: 10px 0 5px;
+	color: #555;
+}
+
+input[type="text"],
+input[type="password"] {
+	padding: 10px;
+	border: 1px solid #cfd8dc;
+	border-radius: 8px;
+	font-size: 14px;
+	transition: border 0.2s;
+}
+
+input:focus {
+	outline: none;
+	border-color: #66bb6a;
+	box-shadow: 0 0 5px rgba(102, 187, 106, 0.3);
+}
+
+.submit-btn {
+	margin-top: 20px;
+	background-color: #43a047;
+	color: white;
+	padding: 12px;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: bold;
+	transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+	background-color: #388e3c;
+}
+
+.form-links {
+	margin-top: 15px;
+	text-align: center;
+	font-size: 14px;
+}
+
+.form-links a {
+	color: #2e7d32;
+	text-decoration: none;
+	margin: 0 10px;
+	transition: color 0.3s;
+}
+
+.form-links a:hover {
+	color: #1b5e20;
+	text-decoration: underline;
+}
+.mui-textfield {
+  position: relative;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.mui-textfield input {
+  width: 95%;
+  padding: 12px 12px 12px 12px;
+  font-size: 16px;
+  border-radius: 4px;
+  outline: none;
+  background: none;
+  transition: 0.2s;
+  height: 64px;
+}
+
+.mui-textfield label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: white;
+  padding: 0 4px;
+  font-size: 16px;
+  color: #666;
+  transition: 0.2s;
+  pointer-events: none;
+}
+
+
+.mui-textfield input:focus + label,
+.mui-textfield input:not(:placeholder-shown) + label {
+  top: -10px;
+  left: 8px;
+  font-size: 12px;
+  color: #2e7d32;
+}
+
+.modal-content {
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+#registrationForm .form-label {
+  font-weight: 500;
+}
+
+
+
